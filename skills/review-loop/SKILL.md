@@ -9,7 +9,7 @@ Each round, a T3 delegate reviewer runs against the pushed head. You verify ever
 
 ## Panel
 
-Do not use Opus in this workflow; it belongs to `council`. Use the other models the user names. Otherwise use Sol only:
+Use the models the user names. Otherwise use Sol only (do not add Opus by default):
 
 | Lane | target |
 |---|---|
