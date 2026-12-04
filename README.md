@@ -23,7 +23,7 @@ My essential skills for agentic work. Forked from [tstack](https://github.com/t3
 bash install.sh
 ```
 
-Links each skill into `~/.agents/skills/<name>` (read by Codex & other agents), then `~/.claude/skills/<name>` to that. Run it again after adding or renaming a skill.
+Links each skill into `~/.agents/skills/<name>` (read by Codex & other agents), then links `~/.claude/skills/<name>` and `~/.gemini/config/skills/<name>` (Antigravity) to that. Run it again after adding or renaming a skill.
 
 ## Requirements
 
