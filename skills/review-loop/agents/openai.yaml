@@ -1,4 +1,4 @@
 interface:
   display_name: "Review Loop"
-  short_description: "Sol T3 delegate reviews until a round is clean"
+  short_description: "Bounded Sol T3 delegate reviews (max 2 rounds) for blocking issues"
   default_prompt: "Use $review-loop to run independent reviews of this PR before finalizing it."
