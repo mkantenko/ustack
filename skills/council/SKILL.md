@@ -11,7 +11,7 @@ Bring in a panel of models to review a user's descriptive request, plan or chang
 
 | Lane | Target |
 |---|---|
-| Opus | `{"providerInstanceId":"claudeAgent","model":"claude-opus-5-5","options":{"effort":"xhigh"}}` |
+| Opus | `{"providerInstanceId":"claudeAgent","model":"claude-opus-5-6","options":{"effort":"xhigh"}}` |
 | Sol | `{"providerInstanceId":"codex","model":"gpt-6.2-sol","options":{"reasoningEffort":"xhigh","serviceTier":"default"}}` |
 | Gemini | `{"providerInstanceId":"antigravity","model":"gemini-4-neon","options":{"thought_level":"xhigh"}}` |
 
