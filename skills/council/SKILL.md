@@ -19,7 +19,7 @@ Call `orchestrator_capabilities` first to confirm model IDs and options. Report 
 
 ## Run
 
-Start one delegate subagent per model in parallel with `runtimeMode:"auto"`. For code reviews, run them in your checkout to allow for running tests easily. (`isolation:"shared"`)
+Start one delegate subagent per model in parallel with `runtimeMode:"auto"`. Use `runtimeMode:"full-access"` for Gemini, since Antigravity doesn't offer `auto`. For code reviews, run them in your checkout to allow for running tests easily. (`isolation:"shared"`)
 
 Pass every delegate the original request, user corrections, constraints, and relevant artifacts. For code, add the repo, base, exact head SHA, scoped diff, and verification results. Reviewers are review-only: no edits, commits, pushes, or PR posts, and they leave the working tree as found. Don't show reviewers each other's answers before their independent first pass.
 
