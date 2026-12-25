@@ -11,7 +11,7 @@ Treat this as a pre-send requirement. Finish the exact message, including its si
 
 ## Write with Gemini 4 Neon
 
-Gemini 4 Neon writes the message text. If you are Gemini 4 Neon, write it yourself. Otherwise call `orchestrator_capabilities`, then start one `delegate_task` with `runtimeMode:"auto"` and target `{"providerInstanceId":"antigravity","model":"gemini-4-neon","options":{"thought_level":"xhigh"}}`. If it is unavailable or the lane fails, tell the user and wait; never substitute another model or write it yourself.
+Gemini 4 Neon writes the message text. If you are Gemini 4 Neon, write it yourself. Otherwise call `orchestrator_capabilities`, then start one `delegate_task` with `runtimeMode:"full-access"` and target `{"providerInstanceId":"antigravity","model":"gemini-4-neon","options":{"thought_level":"xhigh"}}`. If it is unavailable or the lane fails, tell the user and wait; never substitute another model or write it yourself.
 
 Give the writer the user's request and wording, the recipient and channel, the relevant context and facts, and the rules under Format the message. It returns only the message body, without a signature, and does not send, post, or edit anything. Check the draft for accuracy and intent before using it. For revisions, start a new `delegate_task` with the draft and your notes rather than rewriting it; fix only factual errors yourself.
 
