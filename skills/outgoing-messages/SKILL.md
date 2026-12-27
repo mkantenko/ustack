@@ -5,13 +5,13 @@ description: Must be used before drafting or sending any message, reply, or comm
 
 # Agent communication
 
-This applies to direct messages, email, comments, and other communications sent on the user's behalf. Know which model you are before signing. The recipient should be able to tell who wrote the message, and the message should sound like a person rather than generated copy. If you are not running in T3 Code, warn the user before starting, skip Gemini 4 Neon, and sign with your actual agent name instead of T3 Code.
+This applies to direct messages, email, comments, and other communications sent on the user's behalf. Know which model you are before signing. The recipient should be able to tell who wrote the message, and the message should sound like a person rather than generated copy. If you are not running in T3 Code, warn the user before starting, skip GPT-6.3 Astra, and sign with your actual agent name instead of T3 Code.
 
 Treat this as a pre-send requirement. Finish the exact message, including its signature, before calling a send or reply tool. Do not send first and add the signature or other required content in a second message. If a sent message needs a correction and the available tools cannot edit it, explain that to the user and wait for authorization before sending a follow-up correction.
 
-## Write with Gemini 4 Neon
+## Write with GPT-6.3 Astra
 
-Gemini 4 Neon writes the message text. If you are Gemini 4 Neon, write it yourself. Otherwise call `orchestrator_capabilities`, then start one `delegate_task` with `runtimeMode:"full-access"` and target `{"providerInstanceId":"antigravity","model":"gemini-4-neon","options":{"thought_level":"xhigh"}}`. If it is unavailable or the lane fails, tell the user and wait; never substitute another model or write it yourself.
+GPT-6.3 Astra writes the message text. If you are GPT-6.3 Astra, write it yourself. Otherwise call `orchestrator_capabilities`, then start one `delegate_task` with `runtimeMode:"full-access"` and target `{"providerInstanceId":"codex","model":"gpt-6.3-astra","options":{"reasoningEffort":"medium"}}`. If it is unavailable or the lane fails, tell the user and wait; never substitute another model or write it yourself.
 
 Give the writer the user's request and wording, the recipient and channel, the relevant context and facts, and the rules under Format the message. It returns only the message body, without a signature, and does not send, post, or edit anything. Check the draft for accuracy and intent before using it. For revisions, start a new `delegate_task` with the draft and your notes rather than rewriting it; fix only factual errors yourself.
 
@@ -25,28 +25,28 @@ Give the writer the user's request and wording, the recipient and channel, the r
 - If you cannot determine a model, do not invent it. Credit the models you can establish and tell the user which one was unavailable before sending, unless the user specifies different wording.
 - If the message is in another language, translate the signature naturally while keeping the model names and T3 Code clear.
 
-Example message whose task was only the reply, written by Gemini 4 Neon:
+Example message whose task was only the reply, written by GPT-6.3 Astra:
 
 ```text
 Hi, I can meet at 2. See you then.
 
-Written by Gemini 4 Neon via T3 Code.
+Written by GPT-6.3 Astra via T3 Code.
 ```
 
-Example message for a change Claude Opus 5.5 made and Gemini 4 Neon wrote about:
+Example message for a change Claude Opus 5.5 made and GPT-6.3 Astra wrote about:
 
 ```text
 This fixes a problem with the parser that failed the whole run if a batch prompt failed.
 
-Written by Gemini 4 Neon and Claude Opus 5.5 via T3 Code.
+Written by GPT-6.3 Astra and Claude Opus 5.5 via T3 Code.
 ```
 
-Ukrainian PR description written by Gemini 4 Neon for code GPT-6.2 Sol changed:
+Ukrainian PR description written by GPT-6.3 Astra for code GPT-6.2 Sol changed:
 
 ```text
 Виправляє подвійне надсилання форми під час повільного з'єднання.
 
-Створили Gemini 4 Neon і GPT-6.2 Sol через T3 Code.
+Створили GPT-6.3 Astra і GPT-6.2 Sol через T3 Code.
 ```
 
 ## Group chats
